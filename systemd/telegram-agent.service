@@ -1,0 +1,15 @@
+[Unit]
+Description=Telegram Agent bridge to OpenCode
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+ExecStart=/usr/bin/node %h/.telegram-agent/src/main.mjs
+WorkingDirectory=%h/.telegram-agent
+Restart=always
+RestartSec=5
+Environment=HOME=%h
+
+[Install]
+WantedBy=default.target

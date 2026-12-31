@@ -1,0 +1,14 @@
+{
+  "name": "telegram-agent",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Single-user Telegram bridge to OpenCode",
+  "main": "src/main.mjs",
+  "scripts": {
+    "start": "node src/main.mjs"
+  },
+  "dependencies": {
+    "undici": "^7.0.0"
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "instructions": [
+    "context/agent.md",
+    "context/user.md",
+    "context/memory.md"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "telegramBotToken": "",
+  "allowedUserIds": [],
+  "proxy": null,
+  "model": null,
+  "agent": null,
+  "autoApprove": false,
+  "archived": false,
+  "workdir": null,
+  "agentTimeoutMs": 300000,
+  "pollingTimeout": 30,
+  "pollErrorBackoffMs": 5000
+}
